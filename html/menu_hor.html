@@ -1,0 +1,117 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description"/>
+   <link rel="shortcut icon" href="/favicon.ico" />
+   <link rel="stylesheet" type="text/css" href="single.css" />
+   <style>
+     
+
+     
+
+      .menu-main {
+         list-style: none;
+         margin: 0px 0 0px;
+         padding: 5px 0 0px;
+         text-align: center;
+         background: white;
+      }
+
+      .menu-main li {
+         display: inline-block;
+      }
+
+      .menu-main li:after {
+         content: "|";
+         color: #606060;
+         display: inline-block;
+         vertical-align: top;
+      }
+
+      .menu-main li:last-child:after {
+         content: none;
+      }
+
+      .menu-main a {
+         text-decoration: none;
+         font-family: 'Ubuntu Condensed', sans-serif;
+         letter-spacing: 2px;
+         position: relative;
+         padding-bottom: 2px;
+         margin: 0 34px 0 30px;
+         font-size: 14px;
+         text-transform: uppercase;
+         display: inline-block;
+         transition: color .2s;
+      }
+
+      .menu-main a,
+      .menu-main a:visited {
+         color: #9d999d;
+      }
+
+      .menu-main a.current,
+      .menu-main a:hover {
+         color: #feb386;
+      }
+
+      .menu-main a:before,
+      .menu-main a:after {
+         content: "";
+         position: absolute;
+         height: 4px;
+         top: auto;
+         right: 50%;
+         bottom: -5px;
+         left: 50%;
+         background: #feb386;
+         transition: .8s;
+      }
+
+      .menu-main a:hover:before,
+      .menu-main .current:before {
+         left: 0;
+      }
+
+      .menu-main a:hover:after,
+      .menu-main .current:after {
+         right: 0;
+		 			color: #feb386;
+      }
+
+      @media (max-width:550px) {
+         .menu-main {
+            padding-top: 0
+         }
+
+         .menu-main li {
+            display: block;
+         }
+
+         .menu-main li:after {
+            content: none;
+         }
+
+         .menu-main a {
+            padding: 25px 0 20px;
+            margin: 0 30px;
+         }
+      }
+   </style>
+  
+ </head>
+ <body style="background: white">
+
+ <ul class="menu-main">
+         <li><a href="content.html" target="content">ВИЭ Гродненской области</a></li>
+         <li><a href="VIE/start.html" target="content">О ВИЭ</a></li>
+         <li><a href="VZ/start.html" target="content">Задания</a></li>
+		 <li><a href="resursy.html" target="content">Ресурсы</a></li>
+      </ul>
+ </body>
+</html>
+
+
+
